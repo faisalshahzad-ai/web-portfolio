@@ -504,5 +504,137 @@ Sample website projects by **Faisal Shahzad Naeem**. Each project has its own fo
 ![13 Arshad Kamal Global - Showroom Gallery](13-arshad-kamal-global-20-showroom-gallery.png)
 <img width="1600" height="1200" alt="13-arshad-kamal-global-20" src="https://github.com/user-attachments/assets/393acd5f-e11d-4cd6-822a-4afe16e0f499" />
 
+### 14 Screenshots
 
+![14 Solare Malta - Hero Landing](14-solare-malta-01-hero-landing.png)
+<img width="1600" height="1200" alt="14-solare-malta-01" src="PASTE_URL_HERE" />
+<img width="1600" height="1200" alt="14-solare-malta-01-hero-landing (1)" src="https://github.com/user-attachments/assets/c5b339c3-495a-45c3-8ab1-f69137f542cb" />
+
+![14 Solare Malta - Mediterranean Leatherwork Stage](14-solare-malta-02-mediterranean-leatherwork-stage.png)
+<img width="1600" height="1200" alt="14-solare-malta-02" src="PASTE_URL_HERE" />
+<img width="1600" height="1200" alt="14-solare-malta-01-hero-landing" src="https://github.com/user-attachments/assets/2c252099-08fe-495f-9195-f27433cd8295" />
+
+![14 Solare Malta - Signature Categories and Featured Releases](14-solare-malta-03-signature-categories-and-featured-releases.png)
+<img width="1600" height="1200" alt="14-solare-malta-03" src="PASTE_URL_HERE" />
+<img width="1600" height="1200" alt="14-solare-malta-02-animated-collection-stage" src="https://github.com/user-attachments/assets/38728fea-47aa-4979-a44c-d08e508b9273" />
+
+![14 Solare Malta - Featured Atelier Releases](14-solare-malta-04-featured-atelier-releases.png)
+<img width="1600" height="1200" alt="14-solare-malta-04" src="PASTE_URL_HERE" />
+<img width="1600" height="1200" alt="14-solare-malta-03-signature-categories" src="https://github.com/user-attachments/assets/74199664-4dd7-4fbe-a053-c5ae58448a33" />
+
+![14 Solare Malta - Campaign Stories and Service Highlights](14-solare-malta-05-campaign-stories-and-service-highlights.png)
+<img width="1600" height="1200" alt="14-solare-malta-05" src="PASTE_URL_HERE" />
+<img width="1600" height="1200" alt="14-solare-malta-04-featured-atelier-releases" src="https://github.com/user-attachments/assets/8ea4e12c-9d42-49e2-b131-841c34006cb7" />
+
+![14 Solare Malta - Complete Luxury Catalog](14-solare-malta-06-complete-luxury-catalog.png)
+<img width="1600" height="1200" alt="14-solare-malta-06" src="PASTE_URL_HERE" />
+<img width="1600" height="1200" alt="14-solare-malta-05-fashion-fragrance-couture-stories" src="https://github.com/user-attachments/assets/16730422-ebc1-490c-bdeb-39bc3a4e6eaa" />
+
+![14 Solare Malta - Product Quick View](14-solare-malta-07-product-quick-view.png)
+<img width="1600" height="1200" alt="14-solare-malta-07" src="PASTE_URL_HERE" />
+<img width="1600" height="1200" alt="14-solare-malta-06-complete-luxury-catalog" src="https://github.com/user-attachments/assets/c03044a6-7f92-498c-933b-2f81930dbda1" />
+
+![14 Solare Malta - Product Detail](14-solare-malta-08-product-detail.png)
+<img width="1600" height="1200" alt="14-solare-malta-08" src="PASTE_URL_HERE" />
+<img width="1600" height="1200" alt="14-solare-malta-07-product-quick-view" src="https://github.com/user-attachments/assets/d3d73dda-c31d-40f9-8224-e421b29b0122" />
+
+![14 Solare Malta - Client Reviews and Companion Editions](14-solare-malta-09-client-reviews-and-companion-editions.png)
+<img width="1600" height="1200" alt="14-solare-malta-09" src="PASTE_URL_HERE" />
+<img width="1600" height="1200" alt="14-solare-malta-08-product-detail-and-specifications" src="https://github.com/user-attachments/assets/0aaf4830-4d0c-4121-aba4-49c9ce9365e6" />
+
+![14 Solare Malta - Categories Directory](14-solare-malta-10-categories-directory.png)
+<img width="1600" height="1200" alt="14-solare-malta-10" src="PASTE_URL_HERE" />
+<img width="1600" height="1200" alt="14-solare-malta-09-client-reviews-and-companion-editions" src="https://github.com/user-attachments/assets/99d940fe-d37d-4b5a-a214-4099a9fa2efe" />
+
+![14 Solare Malta - Brands Directory](14-solare-malta-11-brands-directory.png)
+<img width="1600" height="1200" alt="14-solare-malta-11" src="PASTE_URL_HERE" />
+<img width="1600" height="1200" alt="14-solare-malta-10-global-categories" src="https://github.com/user-attachments/assets/2da32d70-7849-4593-a738-cc3ef4df7850" />
+
+![14 Solare Malta - Fashion Lookbook](14-solare-malta-12-fashion-lookbook.png)
+<img width="1600" height="1200" alt="14-solare-malta-12" src="PASTE_URL_HERE" />
+<img width="1600" height="1200" alt="14-solare-malta-11-international-brands" src="https://github.com/user-attachments/assets/00fe392f-d3b5-493f-91d3-833fb562d8a5" />
+
+![14 Solare Malta - Special Offers and Promo Codes](14-solare-malta-13-special-offers-and-promo-codes.png)
+<img width="1600" height="1200" alt="14-solare-malta-13" src="PASTE_URL_HERE" />
+<img width="1600" height="1200" alt="14-solare-malta-12-fashion-beauty-campaigns" src="https://github.com/user-attachments/assets/d7e4a413-6d3f-4d4e-97be-e906b679dfad" />
+
+![14 Solare Malta - Sign In](14-solare-malta-14-sign-in.png)
+<img width="1600" height="1200" alt="14-solare-malta-14" src="PASTE_URL_HERE" />
+<img width="1600" height="1200" alt="14-solare-malta-13-special-offers-and-promo-codes" src="https://github.com/user-attachments/assets/cef0e85d-82ed-442f-8b86-8da721a3730d" />
+
+![14 Solare Malta - Create Account](14-solare-malta-15-create-account.png)
+<img width="1600" height="1200" alt="14-solare-malta-15" src="PASTE_URL_HERE" />
+<img width="1600" height="1200" alt="14-solare-malta-14-client-sign-in" src="https://github.com/user-attachments/assets/e1952832-eea7-48e9-bb58-0f781665a4ce" />
+
+![14 Solare Malta - Cart Drawer](14-solare-malta-16-cart-drawer.png)
+<img width="1600" height="1200" alt="14-solare-malta-16" src="PASTE_URL_HERE" />
+<img width="1600" height="1200" alt="14-solare-malta-15-create-client-account" src="https://github.com/user-attachments/assets/e67aff8c-61d0-4905-b88c-637dcd0531f8" />
+
+![14 Solare Malta - Saved Wishlist](14-solare-malta-17-saved-wishlist.png)
+<img width="1600" height="1200" alt="14-solare-malta-17" src="PASTE_URL_HERE" />
+<img width="1600" height="1200" alt="14-solare-malta-16-shopping-bag-drawer" src="https://github.com/user-attachments/assets/0bf37d77-8493-4b55-a2cf-5368defdea45" />
+
+![14 Solare Malta - Shopping Bag](14-solare-malta-18-shopping-bag.png)
+<img width="1600" height="1200" alt="14-solare-malta-18" src="PASTE_URL_HERE" />
+<img width="1600" height="1200" alt="14-solare-malta-17-saved-wishlist" src="https://github.com/user-attachments/assets/3c0fbfe4-67a0-45a7-a655-3c8ee7e53083" />
+
+![14 Solare Malta - Secure Checkout](14-solare-malta-19-secure-checkout.png)
+<img width="1600" height="1200" alt="14-solare-malta-19" src="PASTE_URL_HERE" />
+<img width="1600" height="1200" alt="14-solare-malta-18-shopping-bag-review" src="https://github.com/user-attachments/assets/666c77c5-c66d-47f4-8732-fe942d413956" />
+
+![14 Solare Malta - Order Confirmation](14-solare-malta-20-order-confirmation.png)
+<img width="1600" height="1200" alt="14-solare-malta-20" src="PASTE_URL_HERE" />
+<img width="1600" height="1200" alt="14-solare-malta-19-secure-checkout-shipping" src="https://github.com/user-attachments/assets/0663f148-a3f7-4977-821c-f2de6ad9931e" />
+
+![14 Solare Malta - Order Tracking](14-solare-malta-21-order-tracking.png)
+<img width="1600" height="1200" alt="14-solare-malta-21" src="PASTE_URL_HERE" />
+<img width="1600" height="1200" alt="14-solare-malta-20-order-confirmed" src="https://github.com/user-attachments/assets/4584a907-aa3a-4921-8782-568ac6763bd0" />
+
+![14 Solare Malta - Client Account](14-solare-malta-22-client-account.png)
+<img width="1600" height="1200" alt="14-solare-malta-22" src="PASTE_URL_HERE" />
+<img width="1600" height="1200" alt="14-solare-malta-21-order-tracking-and-history" src="https://github.com/user-attachments/assets/6c001fcc-cf71-4ca8-a452-f75d9ad1c929" />
+
+![14 Solare Malta - Customer Support](14-solare-malta-23-customer-support.png)
+<img width="1600" height="1200" alt="14-solare-malta-23" src="PASTE_URL_HERE" />
+<img width="1600" height="1200" alt="14-solare-malta-22-client-account-dashboard" src="https://github.com/user-attachments/assets/b42b5cd1-fc34-4e0a-a61f-f8d4b9c0983e" />
+
+![14 Solare Malta - Shipping Policy](14-solare-malta-24-shipping-policy.png)
+<img width="1600" height="1200" alt="14-solare-malta-24" src="PASTE_URL_HERE" />
+<img width="1600" height="1200" alt="14-solare-malta-23-customer-support-center" src="https://github.com/user-attachments/assets/94eeedf2-0563-4035-9e10-e5cd64488924" />
+
+![14 Solare Malta - Admin Account Claim](14-solare-malta-25-admin-account-claim.png)
+<img width="1600" height="1200" alt="14-solare-malta-25" src="PASTE_URL_HERE" />
+<img width="1600" height="1200" alt="14-solare-malta-24-shipping-policy" src="https://github.com/user-attachments/assets/8ee854dc-8c23-4bdc-9a96-c7bb11c09187" />
+
+![14 Solare Malta - Admin Overview Dashboard](14-solare-malta-26-admin-overview-dashboard.png)
+<img width="1600" height="1200" alt="14-solare-malta-26" src="PASTE_URL_HERE" />
+<img width="1600" height="1200" alt="14-solare-malta-25-admin-access-gate" src="https://github.com/user-attachments/assets/52d9567c-5cc1-403a-9b95-719aa3e188f8" />
+
+![14 Solare Malta - Admin Products and Import](14-solare-malta-27-admin-products-and-import.png)
+<img width="1600" height="1200" alt="14-solare-malta-27" src="PASTE_URL_HERE" />
+<img width="1600" height="1200" alt="14-solare-malta-26-admin-dashboard-overview" src="https://github.com/user-attachments/assets/274ae5fe-7180-45dc-9b71-15ace0edd76f" />
+
+![14 Solare Malta - Admin Categories and Brands](14-solare-malta-28-admin-categories-and-brands.png)
+<img width="1600" height="1200" alt="14-solare-malta-28" src="PASTE_URL_HERE" />
+<img width="1600" height="1200" alt="14-solare-malta-27-admin-products-and-import" src="https://github.com/user-attachments/assets/3cc75d03-48f7-482f-a47f-bec16202ef58" />
+
+![14 Solare Malta - Admin Orders and Verification](14-solare-malta-29-admin-orders-and-verification.png)
+<img width="1600" height="1200" alt="14-solare-malta-29" src="PASTE_URL_HERE" />
+<img width="1600" height="1200" alt="14-solare-malta-28-admin-categories-and-brands" src="https://github.com/user-attachments/assets/a817e964-bc01-4be6-948a-38613b04c75d" />
+
+![14 Solare Malta - Admin Customers and Inquiries](14-solare-malta-30-admin-customers-and-inquiries.png)
+<img width="1600" height="1200" alt="14-solare-malta-30" src="PASTE_URL_HERE" />
+<img width="1600" height="1200" alt="14-solare-malta-29-admin-orders-and-verification" src="https://github.com/user-attachments/assets/01667b3f-8d4d-407d-a08f-70ab56740b47" />
+
+![14 Solare Malta - Admin Inventory Alerts](14-solare-malta-31-admin-inventory-alerts.png)
+<img width="1600" height="1200" alt="14-solare-malta-31" src="PASTE_URL_HERE" />
+<img width="1600" height="1200" alt="14-solare-malta-30-admin-customers-and-inquiries" src="https://github.com/user-attachments/assets/219b6228-bbbf-48a9-b817-9d2161df5884" />
+
+![14 Solare Malta - Admin Marketing and Themes](14-solare-malta-32-admin-marketing-and-themes.png)
+<img width="1600" height="1200" alt="14-solare-malta-32" src="PASTE_URL_HERE" />
+<img width="1600" height="1200" alt="14-solare-malta-31-admin-inventory-alerts" src="https://github.com/user-attachments/assets/f059a717-cad0-46d4-8e28-30da559ad50e" />
+
+![14 Solare Malta - Admin Store Settings](14-solare-malta-33-admin-store-settings.png)
+<img width="1600" height="1200" alt="14-solare-malta-33" src="PASTE_URL_HERE" />
+<img width="1600" height="1200" alt="14-solare-malta-32-admin-marketing-and-themes" src="https://github.com/user-attachments/assets/f93923be-13a5-4095-9d8d-9cc9801d3039" />
 
