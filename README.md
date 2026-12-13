@@ -26,6 +26,7 @@ Sample website projects by **Faisal Shahzad Naeem**. Each project has its own fo
 | 16 | NEXORA - Global Multi-Category Marketplace | International multi-category e-commerce marketplace with 25 curated departments, supplier product importing, visual storefront builder and full merchant administration | Google AI Studio, React, Tailwind CSS | [16-nexora-global-marketplace.html](16-nexora-global-marketplace.html) |
 | 17 | Zayr Motors - Curated Luxury & Modern Automobiles in Pakistan | Automobile marketplace for exploring, comparing, buying and selling curated sedans, SUVs, jeeps, luxury, sports, hybrid and electric vehicles across Pakistan in PKR | Google AI Studio, React, Tailwind CSS, Express, SQLite | [17-zayr-motors.html](17-zayr-motors.html) |
 | 18 | Business Hub - Offline-First Android Custom Business Management App Builder | Free offline-first Android custom business management app builder with workspaces, visual form builder, local database, tasks, projects, approvals, automation and reports | Google AI Studio, React, Tailwind CSS | [18-business-hub.html](18-business-hub.html) |
+| 19 | FROSTORA - The Winter Mega Store | International winter lifestyle marketplace featuring 2,400 curated cold-weather products across 30 uniquely themed catalog pages | Google AI Studio, React, Tailwind CSS | [19-frostora-winter-mega-store.html](19-frostora-winter-mega-store.html) |
 
 ## Screenshots
 
