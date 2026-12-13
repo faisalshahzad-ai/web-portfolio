@@ -25,6 +25,7 @@ Sample website projects by **Faisal Shahzad Naeem**. Each project has its own fo
 | 15 | Vellora World - International Luxury Marketplace | International luxury e-commerce marketplace with 1,000+ curated products across fashion, electronics, watches, fragrances, home and lifestyle, 18 categories, worldwide delivery, curated collections and bespoke service | Google AI Studio, React, Tailwind CSS | [15-vellora-world-international-luxury-marketplace.html](15-vellora-world-international-luxury-marketplace.html) |
 | 16 | NEXORA - Global Multi-Category Marketplace | International multi-category e-commerce marketplace with 25 curated departments, supplier product importing, visual storefront builder and full merchant administration | Google AI Studio, React, Tailwind CSS | [16-nexora-global-marketplace.html](16-nexora-global-marketplace.html) |
 | 17 | Zayr Motors - Curated Luxury & Modern Automobiles in Pakistan | Automobile marketplace for exploring, comparing, buying and selling curated sedans, SUVs, jeeps, luxury, sports, hybrid and electric vehicles across Pakistan in PKR | Google AI Studio, React, Tailwind CSS, Express, SQLite | [17-zayr-motors.html](17-zayr-motors.html) |
+| 18 | Business Hub - Offline-First Android Custom Business Management App Builder | Free offline-first Android custom business management app builder with workspaces, visual form builder, local database, tasks, projects, approvals, automation and reports | Google AI Studio, React, Tailwind CSS | [18-business-hub.html](18-business-hub.html) |
 
 ## Screenshots
 
