@@ -1,0 +1,6 @@
+{
+  "name": "AVENOR",
+  "description": "Digital Experiences. Beyond Ordinary. An international creative studio, curated object archive, and digital architecture house.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
